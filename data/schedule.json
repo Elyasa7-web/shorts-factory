@@ -1777,5 +1777,19 @@
    "of": 3,
    "wiki": "Slipper clutch"
   }
+ },
+ {
+  "id": "_ZVAGPKa2OE",
+  "format": "garage",
+  "key": "garage|q|Otobüsler neden bu kadar uzun fren mesafesine sahiptir?",
+  "title": "Otobüsler Neden Çok Zor Durur?",
+  "uploadedAt": "2026-11-29T08:31:50.721Z",
+  "publishAt": "2026-11-30T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Bus"
+  }
  }
 ]
