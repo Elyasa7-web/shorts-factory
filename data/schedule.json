@@ -1805,5 +1805,19 @@
    "of": 3,
    "wiki": "Bus"
   }
+ },
+ {
+  "id": "hDM8ejkoTX4",
+  "format": "garage",
+  "key": "garage|Bus|failure",
+  "title": "En Büyük Otobüs Kaç Yolcu Taşır?",
+  "uploadedAt": "2026-11-30T21:27:59.600Z",
+  "publishAt": "2026-12-01T09:00:00.000Z",
+  "hookStyle": "spectacle",
+  "series": {
+   "part": 3,
+   "of": 3,
+   "wiki": "Bus"
+  }
  }
 ]
