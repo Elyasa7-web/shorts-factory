@@ -762,5 +762,9 @@
  {
   "key": "garage|Bus|failure",
   "at": "2026-11-30T21:27:59.601Z"
+ },
+ {
+  "key": "garage|q|Elektrikli araç şarj olurken neden ısınır?",
+  "at": "2026-12-02T09:12:06.979Z"
  }
 ]

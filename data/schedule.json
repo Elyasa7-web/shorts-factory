@@ -1819,5 +1819,19 @@
    "of": 3,
    "wiki": "Bus"
   }
+ },
+ {
+  "id": "B1AkX4XUUbA",
+  "format": "garage",
+  "key": "garage|q|Elektrikli araç şarj olurken neden ısınır?",
+  "title": "Elektrikli Araç Şarj Olurken Neden Isınır?",
+  "uploadedAt": "2026-12-02T09:12:06.979Z",
+  "publishAt": "2026-12-02T17:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Lithium-ion battery"
+  }
  }
 ]
