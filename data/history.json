@@ -766,5 +766,9 @@
  {
   "key": "garage|q|Elektrikli araç şarj olurken neden ısınır?",
   "at": "2026-12-02T09:12:06.979Z"
+ },
+ {
+  "key": "garage|Lithium-ion battery|failure",
+  "at": "2026-12-03T11:31:50.844Z"
  }
 ]

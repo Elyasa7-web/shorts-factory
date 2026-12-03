@@ -1833,5 +1833,19 @@
    "of": 3,
    "wiki": "Lithium-ion battery"
   }
+ },
+ {
+  "id": "5eXGWg2ShR4",
+  "format": "garage",
+  "key": "garage|Lithium-ion battery|failure",
+  "title": "Bozuk Lityum Bataryayla Sürersen Ne Olur?",
+  "uploadedAt": "2026-12-03T11:31:50.843Z",
+  "publishAt": "2026-12-03T17:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Lithium-ion battery"
+  }
  }
 ]
