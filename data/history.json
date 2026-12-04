@@ -774,5 +774,9 @@
  {
   "key": "garage|Lithium-ion battery|surprise",
   "at": "2026-12-04T07:56:50.644Z"
+ },
+ {
+  "key": "garage|Railway signalling|failure",
+  "at": "2026-12-04T17:02:59.078Z"
  }
 ]

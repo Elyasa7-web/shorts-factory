@@ -1861,5 +1861,19 @@
    "of": 3,
    "wiki": "Lithium-ion battery"
   }
+ },
+ {
+  "id": "U6wjYz2l4N0",
+  "format": "garage",
+  "key": "garage|Railway signalling|failure",
+  "title": "Trenler Neden Hemen Fren Yapıp Duramaz?",
+  "uploadedAt": "2026-12-04T17:02:59.078Z",
+  "publishAt": "2026-12-05T09:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Railway signalling"
+  }
  }
 ]
