@@ -1903,5 +1903,19 @@
    "of": 3,
    "wiki": "Railway signalling"
   }
+ },
+ {
+  "id": "UPYj36lERaA",
+  "format": "garage",
+  "key": "garage|Stall (fluid dynamics)|failure",
+  "title": "Uçak Motoru Çalışırken Neden Aniden Düşer?",
+  "uploadedAt": "2026-12-05T17:44:53.466Z",
+  "publishAt": "2026-12-06T17:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Stall (fluid dynamics)"
+  }
  }
 ]
