@@ -1973,5 +1973,19 @@
    "of": 3,
    "wiki": "Combine harvester"
   }
+ },
+ {
+  "id": "4Efz6DA3jIk",
+  "format": "garage",
+  "key": "garage|q|Biçerdöver tarlada nasıl çalışır?",
+  "title": "Biçerdöver Tohumu Sapından Nasıl Ayırır?",
+  "uploadedAt": "2026-12-08T16:53:36.337Z",
+  "publishAt": "2026-12-09T09:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 3,
+   "of": 3,
+   "wiki": "Combine harvester"
+  }
  }
 ]
