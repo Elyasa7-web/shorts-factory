@@ -2001,5 +2001,19 @@
    "of": 3,
    "wiki": "Sailboat"
   }
+ },
+ {
+  "id": "OhOw4aG2dng",
+  "format": "garage",
+  "key": "garage|Sailboat|wow",
+  "title": "Fırtınada Yanlış Yelken Açarsan Ne Olur?",
+  "uploadedAt": "2026-12-10T06:59:57.491Z",
+  "publishAt": "2026-12-10T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Sailboat"
+  }
  }
 ]
