@@ -2015,5 +2015,19 @@
    "of": 3,
    "wiki": "Sailboat"
   }
+ },
+ {
+  "id": "wFe_jXP-mAQ",
+  "format": "garage",
+  "key": "garage|Sailboat|mistake",
+  "title": "Fırtınada En Güvenli Yelken Tipi Hangisidir?",
+  "uploadedAt": "2026-12-10T07:10:38.749Z",
+  "publishAt": "2026-12-10T17:00:00.000Z",
+  "hookStyle": "other",
+  "series": {
+   "part": 3,
+   "of": 3,
+   "wiki": "Sailboat"
+  }
  }
 ]
