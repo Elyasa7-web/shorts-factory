@@ -2043,5 +2043,19 @@
    "of": 3,
    "wiki": "Chain drive"
   }
+ },
+ {
+  "id": "-Y5765sKTz4",
+  "format": "garage",
+  "key": "garage|Chain drive|surprise",
+  "title": "Motosiklette Avara Dişli Olmazsa Ne Olur?",
+  "uploadedAt": "2026-12-11T00:29:46.382Z",
+  "publishAt": "2026-12-11T17:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Chain drive"
+  }
  }
 ]
