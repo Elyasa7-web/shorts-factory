@@ -2057,5 +2057,19 @@
    "of": 3,
    "wiki": "Chain drive"
   }
+ },
+ {
+  "id": "8_Z9QTboPHQ",
+  "format": "garage",
+  "key": "garage|Chain drive|failure",
+  "title": "Ters Dişli Zincir Ne Kadar Güçlü?",
+  "uploadedAt": "2026-12-11T15:10:45.496Z",
+  "publishAt": "2026-12-12T09:00:00.000Z",
+  "hookStyle": "spectacle",
+  "series": {
+   "part": 3,
+   "of": 3,
+   "wiki": "Chain drive"
+  }
  }
 ]
