@@ -2071,5 +2071,19 @@
    "of": 3,
    "wiki": "Chain drive"
   }
+ },
+ {
+  "id": "OytHf5usq6o",
+  "format": "garage",
+  "key": "garage|q|Fren hidroliği biterse fren pedalı ne yapar?",
+  "title": "Fren Hidroliği Biterse Fren Pedalı Ne Yapar?",
+  "uploadedAt": "2026-12-11T15:21:19.506Z",
+  "publishAt": "2026-12-12T17:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Brake fluid"
+  }
  }
 ]
