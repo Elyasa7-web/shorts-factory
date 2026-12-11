@@ -2029,5 +2029,19 @@
    "of": 3,
    "wiki": "Sailboat"
   }
+ },
+ {
+  "id": "TiYD4MwqMvk",
+  "format": "garage",
+  "key": "garage|q|Motosiklet zinciri sürüş sırasında kopsa ne olur?",
+  "title": "Motosiklet Zinciri Yolda Kopsa Ne Olur?",
+  "uploadedAt": "2026-12-11T00:12:57.277Z",
+  "publishAt": "2026-12-11T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Chain drive"
+  }
  }
 ]
