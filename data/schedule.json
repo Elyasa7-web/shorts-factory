@@ -2141,5 +2141,19 @@
    "of": 3,
    "wiki": "Bus rapid transit"
   }
+ },
+ {
+  "id": "PcyT34_vfVQ",
+  "format": "garage",
+  "key": "garage|Bus rapid transit|wow",
+  "title": "Metrobüsler Günde Kaç Milyon İnsan Taşıyor?",
+  "uploadedAt": "2026-12-14T22:33:39.283Z",
+  "publishAt": "2026-12-15T09:00:00.000Z",
+  "hookStyle": "other",
+  "series": {
+   "part": 3,
+   "of": 3,
+   "wiki": "Bus rapid transit"
+  }
  }
 ]
