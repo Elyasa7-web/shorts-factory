@@ -2127,5 +2127,19 @@
    "of": 3,
    "wiki": "Bus rapid transit"
   }
+ },
+ {
+  "id": "0Dl7rn-v0XQ",
+  "format": "garage",
+  "key": "garage|Bus rapid transit|surprise",
+  "title": "Metrobüsü Normal Otobüs Sanırsan Ne Olur?",
+  "uploadedAt": "2026-12-14T05:24:29.501Z",
+  "publishAt": "2026-12-14T17:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Bus rapid transit"
+  }
  }
 ]
