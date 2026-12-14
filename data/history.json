@@ -858,5 +858,9 @@
  {
   "key": "garage|Bus rapid transit|wow",
   "at": "2026-12-14T22:33:39.284Z"
+ },
+ {
+  "key": "garage|Airplane|failure",
+  "at": "2026-12-14T22:46:07.249Z"
  }
 ]
