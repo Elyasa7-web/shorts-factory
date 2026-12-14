@@ -2113,5 +2113,19 @@
    "of": 3,
    "wiki": "Brake fluid"
   }
+ },
+ {
+  "id": "LwDcOVedLw4",
+  "format": "garage",
+  "key": "garage|Bus rapid transit|mistake",
+  "title": "Metrobüs Kavşakta Neden Asla Sana Yol Vermez?",
+  "uploadedAt": "2026-12-14T05:12:12.124Z",
+  "publishAt": "2026-12-14T09:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Bus rapid transit"
+  }
  }
 ]
