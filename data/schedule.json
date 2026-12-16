@@ -2197,5 +2197,19 @@
    "of": 3,
    "wiki": "Airplane"
   }
+ },
+ {
+  "id": "NXOZFr3DCUk",
+  "format": "garage",
+  "key": "garage|Light rail|failure",
+  "title": "Hafif Raylı Sistemler Neden 'Hafif' Denir?",
+  "uploadedAt": "2026-12-16T19:03:06.842Z",
+  "publishAt": "2026-12-17T09:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Light rail"
+  }
  }
 ]
