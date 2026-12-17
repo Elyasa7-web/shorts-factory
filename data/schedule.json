@@ -2239,5 +2239,19 @@
    "of": 3,
    "wiki": "Light rail"
   }
+ },
+ {
+  "id": "uXspgesI1H8",
+  "format": "garage",
+  "key": "garage|q|Dünyanın en büyük kara aracı hangisi ve nasıl hareket eder?",
+  "title": "Dünyanın En Büyük Kara Aracı Ne Kadar Ağır?",
+  "uploadedAt": "2026-12-17T23:57:45.513Z",
+  "publishAt": "2026-12-18T17:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Bagger 288"
+  }
  }
 ]
