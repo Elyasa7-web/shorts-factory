@@ -2211,5 +2211,19 @@
    "of": 3,
    "wiki": "Light rail"
   }
+ },
+ {
+  "id": "uj0px-EyIKM",
+  "format": "garage",
+  "key": "garage|Light rail|mistake",
+  "title": "Hafif Raylı Hatta Girersen Ne Olur?",
+  "uploadedAt": "2026-12-17T01:10:08.709Z",
+  "publishAt": "2026-12-17T17:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Light rail"
+  }
  }
 ]
