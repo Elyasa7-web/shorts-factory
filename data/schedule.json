@@ -2253,5 +2253,19 @@
    "of": 3,
    "wiki": "Bagger 288"
   }
+ },
+ {
+  "id": "LHfGIljJlaE",
+  "format": "garage",
+  "key": "garage|Bagger 288|surprise",
+  "title": "Dev Ekskavatör Dış Güç Olmadan Çalışır mı?",
+  "uploadedAt": "2026-12-18T17:50:15.888Z",
+  "publishAt": "2026-12-19T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Bagger 288"
+  }
  }
 ]
