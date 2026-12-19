@@ -2281,5 +2281,19 @@
    "of": 3,
    "wiki": "Bagger 288"
   }
+ },
+ {
+  "id": "W3haCRQVXGs",
+  "format": "garage",
+  "key": "garage|q|Dev konteyner gemisi limana nasıl yanaşır?",
+  "title": "Dev Konteyner Gemisi Limana Kendi Başına Neden Yanaşamaz?",
+  "uploadedAt": "2026-12-19T14:16:17.352Z",
+  "publishAt": "2026-12-20T09:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Container ship"
+  }
  }
 ]
