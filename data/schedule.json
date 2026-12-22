@@ -2337,5 +2337,19 @@
    "of": 3,
    "wiki": "V-twin engine"
   }
+ },
+ {
+  "id": "oLrNO4qRn3g",
+  "format": "garage",
+  "key": "garage|V-twin engine|failure",
+  "title": "V-Twin Motor Teklerse Ne Olur?",
+  "uploadedAt": "2026-12-22T01:29:23.089Z",
+  "publishAt": "2026-12-22T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "V-twin engine"
+  }
  }
 ]
