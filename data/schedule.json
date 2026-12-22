@@ -2365,5 +2365,19 @@
    "of": 3,
    "wiki": "V-twin engine"
   }
+ },
+ {
+  "id": "yLQtKrWi2fw",
+  "format": "garage",
+  "key": "garage|q|Tırlar neden uzun yolda iki şoförle gider?",
+  "title": "Tırlar Uzun Yola Neden İki Şoförle Çıkar?",
+  "uploadedAt": "2026-12-22T22:16:08.612Z",
+  "publishAt": "2026-12-23T17:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Tachograph"
+  }
  }
 ]
