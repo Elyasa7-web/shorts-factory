@@ -2379,5 +2379,19 @@
    "of": 3,
    "wiki": "Tachograph"
   }
+ },
+ {
+  "id": "GC2MZzb-3O4",
+  "format": "garage",
+  "key": "garage|Tachograph|mistake",
+  "title": "Takografta Mola Modunu Unutursan Ne Olur?",
+  "uploadedAt": "2026-12-23T10:12:03.726Z",
+  "publishAt": "2026-12-24T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Tachograph"
+  }
  }
 ]
