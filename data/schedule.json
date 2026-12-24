@@ -2407,5 +2407,19 @@
    "of": 3,
    "wiki": "Tachograph"
   }
+ },
+ {
+  "id": "qd7I1DKX7Eo",
+  "format": "garage",
+  "key": "garage|q|Zincirli triger ile kayışlı triger arasındaki fark nedir?",
+  "title": "Triger Kayışı mı Yoksa Triger Zinciri mi?",
+  "uploadedAt": "2026-12-24T11:40:55.441Z",
+  "publishAt": "2026-12-25T09:00:00.000Z",
+  "hookStyle": "other",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Timing belt (camshaft)"
+  }
  }
 ]
