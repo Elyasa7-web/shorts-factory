@@ -2463,5 +2463,19 @@
    "of": 3,
    "wiki": "Level crossing"
   }
+ },
+ {
+  "id": "4Qc0fxopBAY",
+  "format": "garage",
+  "key": "garage|Level crossing|mistake",
+  "title": "Hemzemin Geçitte Tren Gelirken Durmazsan Ne Olur?",
+  "uploadedAt": "2026-12-26T13:03:05.684Z",
+  "publishAt": "2026-12-27T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Level crossing"
+  }
  }
 ]
