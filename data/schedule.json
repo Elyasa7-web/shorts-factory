@@ -2491,5 +2491,19 @@
    "of": 3,
    "wiki": "Level crossing"
   }
+ },
+ {
+  "id": "Bch4E6Fx_q8",
+  "format": "garage",
+  "key": "garage|q|Uçak inişte neden sert iner?",
+  "title": "Uçak İniş Takımları Açılmazsa Ne Olur?",
+  "uploadedAt": "2026-12-27T08:56:56.603Z",
+  "publishAt": "2026-12-28T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Landing gear"
+  }
  }
 ]
