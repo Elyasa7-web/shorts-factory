@@ -962,5 +962,9 @@
  {
   "key": "garage|Landing gear|wow",
   "at": "2026-12-27T09:08:58.092Z"
+ },
+ {
+  "key": "garage|Landing gear|failure",
+  "at": "2026-12-29T02:31:06.656Z"
  }
 ]

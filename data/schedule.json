@@ -2519,5 +2519,19 @@
    "of": 3,
    "wiki": "Landing gear"
   }
+ },
+ {
+  "id": "Ev8KU3-gKA8",
+  "format": "garage",
+  "key": "garage|Landing gear|failure",
+  "title": "Uçak İniş Takımı Gövdeyi Nasıl Korur?",
+  "uploadedAt": "2026-12-29T02:31:06.655Z",
+  "publishAt": "2026-12-29T09:00:00.000Z",
+  "hookStyle": "spectacle",
+  "series": {
+   "part": 3,
+   "of": 3,
+   "wiki": "Landing gear"
+  }
  }
 ]
