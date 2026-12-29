@@ -2533,5 +2533,19 @@
    "of": 3,
    "wiki": "Landing gear"
   }
+ },
+ {
+  "id": "d5UyH8kzntA",
+  "format": "garage",
+  "key": "garage|Gantry crane|mistake",
+  "title": "Portal Vinç Neden Tekerleklidir?",
+  "uploadedAt": "2026-12-29T02:43:07.469Z",
+  "publishAt": "2026-12-29T17:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Gantry crane"
+  }
  }
 ]

@@ -966,5 +966,9 @@
  {
   "key": "garage|Landing gear|failure",
   "at": "2026-12-29T02:31:06.656Z"
+ },
+ {
+  "key": "garage|Gantry crane|mistake",
+  "at": "2026-12-29T02:43:07.470Z"
  }
 ]
