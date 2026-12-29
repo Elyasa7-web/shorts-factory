@@ -2547,5 +2547,19 @@
    "of": 3,
    "wiki": "Gantry crane"
   }
+ },
+ {
+  "id": "V0vfpxdOgy8",
+  "format": "garage",
+  "key": "garage|Gantry crane|wow",
+  "title": "Ağır Yükü Tavana Asarsan Ne Olur?",
+  "uploadedAt": "2026-12-29T10:58:00.386Z",
+  "publishAt": "2026-12-30T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Gantry crane"
+  }
  }
 ]
