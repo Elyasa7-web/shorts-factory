@@ -2575,5 +2575,19 @@
    "of": 3,
    "wiki": "Gantry crane"
   }
+ },
+ {
+  "id": "UjqReJsAUhA",
+  "format": "garage",
+  "key": "garage|q|Buzkıran gemi buzu nasıl kırar?",
+  "title": "Buzkıran Gemi Buzu Nasıl Kırar?",
+  "uploadedAt": "2026-12-30T16:20:57.191Z",
+  "publishAt": "2026-12-31T09:00:00.000Z",
+  "hookStyle": "why",
+  "series": {
+   "part": 1,
+   "of": 3,
+   "wiki": "Icebreaker"
+  }
  }
 ]
