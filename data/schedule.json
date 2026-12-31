@@ -2589,5 +2589,19 @@
    "of": 3,
    "wiki": "Icebreaker"
   }
+ },
+ {
+  "id": "z5yM0o-NGTM",
+  "format": "garage",
+  "key": "garage|Icebreaker|surprise",
+  "title": "Normal Gemi Donmuş Denize Girerse Ne Olur?",
+  "uploadedAt": "2026-12-31T10:52:23.156Z",
+  "publishAt": "2026-12-31T17:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Icebreaker"
+  }
  }
 ]
