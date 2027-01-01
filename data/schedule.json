@@ -2631,5 +2631,19 @@
    "of": 3,
    "wiki": "Single-cylinder engine"
   }
+ },
+ {
+  "id": "HxmInBQEnr8",
+  "format": "garage",
+  "key": "garage|Single-cylinder engine|mistake",
+  "title": "Tek Silindirli Motorda Gazı Köklersen Ne Olur?",
+  "uploadedAt": "2027-01-01T08:32:47.760Z",
+  "publishAt": "2027-01-02T09:00:00.000Z",
+  "hookStyle": "consequence",
+  "series": {
+   "part": 2,
+   "of": 3,
+   "wiki": "Single-cylinder engine"
+  }
  }
 ]
